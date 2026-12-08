@@ -118,7 +118,7 @@ h2 { margin: 0; font-size: 13px; font-weight: 550; letter-spacing: -.015em; }
 h3 { margin: 0 0 6px; font-size: 17px; line-height: 1.5; font-weight: 550; letter-spacing: -.025em; }
 .project p, .job p, .education > p, .skills > p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.8; }
 .project .role { margin-bottom: 10px; color: var(--ink); font-size: 12px; }
-.job > p + p, .skills > p + p { margin-top: 10px; }
+.project p + p, .job > p + p, .skills > p + p { margin-top: 10px; }
 .project .tech, .job .tech { margin-top: 10px; color: var(--accent); font: 10px/1.8 var(--mono); }
 .project .project-links { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 8px; font-size: 12px; }
 .project-links a { padding-block: 3px; }

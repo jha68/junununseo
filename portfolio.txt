@@ -49,7 +49,8 @@ SELECTED PROJECTS
 BigBunGi
 Practice lab (Korean): https://bigbungi.com/
 Repository: https://github.com/jha68/BigBunGi
-Built a browser-based lab for the practical portion of Korea’s Big Data Analysis Engineer exam. Learners can solve 50 practice problems and take 11 three-hour mock exams without installing Python. Pyodide runs their code in a Web Worker. The grader checks numeric answers and scores predictions submitted as CSV files using metrics such as ROC AUC and RMSE.
+Built a browser-based lab for the practical portion of Korea’s Big Data Analysis Engineer exam. Learners can solve 50 practice problems and take 11 three-hour mock exams without installing Python. Pyodide runs their code in a Web Worker.
+The AI tutor uses the problem requirements, the learner’s code, and recent output to give step-by-step hints and explain errors. After a mock exam, it compares the submission with a reference solution to explain the score. Learners can turn each problem’s Q&A into review notes with key code snippets or ask for a summary of passages they highlighted across problems.
 Technologies: React · CodeMirror · Pyodide · Cloudflare Workers · D1
 
 Anchorive
