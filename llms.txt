@@ -4,7 +4,7 @@
 
 ## Portfolio
 
-- [Full plain-text portfolio](https://junununseo.com/portfolio.txt): Introduction, education, engineering experience, all four projects, skills, and contact information. No JavaScript or interaction required.
+- [Full plain-text portfolio](https://junununseo.com/portfolio.txt): Introduction, education, engineering experience, selected projects, skills, and contact information. No JavaScript or interaction required.
 - [Website](https://junununseo.com/): The same portfolio in semantic HTML, with ProfilePage and Person JSON-LD. Text is present in the initial response; the optional entrance animation does not generate content.
 - [한국어 포트폴리오](https://junununseo.com/ko/): 소개, 학력, 경력, 프로젝트, 기술 및 연락처를 담은 전체 한국어 버전. 상단의 English / 한국어 버튼으로 언어를 전환할 수 있으며, 모든 본문은 JavaScript 없이도 읽을 수 있습니다.
 - [한국어 텍스트 포트폴리오](https://junununseo.com/ko/portfolio.txt): 한국어 페이지와 동일한 포트폴리오를 제공하는 일반 텍스트 버전.
@@ -14,7 +14,8 @@
 
 - [Education](https://junununseo.com/#education): B.S. Computer Science, Artificial Intelligence & Media, Georgia Institute of Technology, January 2022–December 2024. Overall GPA: 3.77/4.0; major GPA: 3.87/4.0. Georgia State University, Atlanta, GA, August 2019–December 2021: majored in Computer Science. Overall GPA: 4.07/4.3; major GPA: 4.08/4.3.
 - [Experience](https://junununseo.com/#experience): Republic of Korea Navy, AI Developer (Military Service) and LLM Project Lead (June 2025–present), leading a Navy-wide LLM assistant and representing a seven-developer team; Aimgonna (January–June 2025), improving routing accuracy from 70% to 92% and category-match scores from 38% to 52%; and NextIts (May–August 2023).
-- [Selected projects](https://junununseo.com/#projects): Anchorive; ARC reasoning agent, which achieved the highest class score at 3× the runner-up; TerraVision; and New York Taxi Data Analysis.
+- [Selected projects](https://junununseo.com/#projects): BigBunGi, Anchorive, the ARC reasoning agent (highest class score, 3× the runner-up), TerraVision, and New York Taxi Data Analysis.
+- [BigBunGi practice lab](https://bigbungi.com/): In-browser Python practice for Korea’s Big Data Analysis Engineer certification, with 50 practice problems and 11 three-hour mock exams.
 - [Skills](https://junununseo.com/#skills): Java, Python, C, C#, JavaScript, TypeScript; Vue, React, LangGraph, LangSmith, FastAPI, Pydantic, vLLM; MySQL, PostgreSQL, Qdrant, HTML, CSS, Unity, Android Studio, Git, Docker. Korean (native) and English (professional).
 
 ## Contact and profiles
@@ -25,4 +26,5 @@
 
 ## Project repositories
 
+- [BigBunGi](https://github.com/jha68/BigBunGi)
 - [ARC reasoning agent](https://github.com/jha68/KBAI-to-ARC)

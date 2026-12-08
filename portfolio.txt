@@ -46,6 +46,12 @@ Technologies: JavaScript · MySQL · HTML
 
 SELECTED PROJECTS
 
+BigBunGi
+Practice lab (Korean): https://bigbungi.com/
+Repository: https://github.com/jha68/BigBunGi
+Built a browser-based lab for the practical portion of Korea’s Big Data Analysis Engineer exam. Learners can solve 50 practice problems and take 11 three-hour mock exams without installing Python. Pyodide runs their code in a Web Worker. The grader checks numeric answers and scores predictions submitted as CSV files using metrics such as ROC AUC and RMSE.
+Technologies: React · CodeMirror · Pyodide · Cloudflare Workers · D1
+
 Anchorive
 Built multi-stage review workflows and benchmarked 20+ open-source LLMs. Designed a LangGraph workflow for structured handover documents with source traceability and schema validation. Specified human review and scoped revisions with patch validation, preservation of user edits, and versioned history.
 Technologies: Python · FastAPI · OpenRouter · Pydantic · LangGraph

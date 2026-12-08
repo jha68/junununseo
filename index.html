@@ -21,7 +21,7 @@
   <link rel="alternate" hreflang="x-default" href="https://junununseo.com/">
   <link rel="alternate" type="text/plain" title="Junseo Ha — plain-text portfolio" href="/portfolio.txt">
   <link rel="icon" href="/favicon.svg?v=e21d38aab2d5" type="image/svg+xml">
-  <link rel="stylesheet" href="/styles.css?v=d1345d9f11ff">
+  <link rel="stylesheet" href="/styles.css?v=688688eb6022">
   <title>Junseo Ha — Software Engineer</title>
   <script type="application/ld+json">
   {
@@ -32,6 +32,14 @@
     "url": "https://junununseo.com/",
     "name": "Junseo Ha — Software Engineer",
     "description": "Projects, engineering experience, education, and contact information for Junseo Ha.",
+    "mentions": {
+      "@type": "WebApplication",
+      "name": "BigBunGi",
+      "url": "https://bigbungi.com/",
+      "inLanguage": "ko",
+      "applicationCategory": "EducationalApplication",
+      "author": { "@id": "https://junununseo.com/#junseo-ha" }
+    },
     "mainEntity": {
       "@type": "Person",
       "@id": "https://junununseo.com/#junseo-ha",
@@ -190,8 +198,21 @@
             <h2 id="projects-title" data-stream>Selected projects</h2>
             <span class="section-note">Ideas into interfaces</span>
           </div>
-          <article class="project">
+          <article class="project" id="bigbungi" aria-labelledby="bigbungi-title">
             <span class="project-index" aria-hidden="true">01</span>
+            <div>
+              <h3 id="bigbungi-title" data-stream>BigBunGi</h3>
+              <p data-stream>Built a browser-based lab for the practical portion of Korea’s Big Data Analysis Engineer exam. Learners can solve 50 practice problems and take 11 three-hour mock exams without installing Python. Pyodide runs their code in a Web Worker. The grader checks numeric answers and scores predictions submitted as CSV files using metrics such as ROC AUC and RMSE.</p>
+              <p class="tech" data-stream>React · CodeMirror · Pyodide · Cloudflare Workers · D1</p>
+              <p class="project-links" data-stream>
+                <a href="https://bigbungi.com/" hreflang="ko">Open practice lab (Korean) <span class="external-icon" aria-hidden="true"></span></a>
+                <a href="https://github.com/jha68/BigBunGi">View source on GitHub <span class="external-icon" aria-hidden="true"></span></a>
+              </p>
+            </div>
+            <span class="project-kind" data-stream>Exam prep</span>
+          </article>
+          <article class="project">
+            <span class="project-index" aria-hidden="true">02</span>
             <div>
               <h3 data-stream>Anchorive</h3>
               <p data-stream>Built multi-stage review workflows and benchmarked 20+ open-source LLMs. Designed a LangGraph workflow for structured handover documents with source traceability and schema validation. Specified human review and scoped revisions with patch validation, preservation of user edits, and versioned history.</p>
@@ -200,7 +221,7 @@
             <span class="project-kind" data-stream>LLM workflows</span>
           </article>
           <article class="project">
-            <span class="project-index" aria-hidden="true">02</span>
+            <span class="project-index" aria-hidden="true">03</span>
             <div>
               <h3 data-stream><a href="https://github.com/jha68/KBAI-to-ARC" aria-label="ARC reasoning agent GitHub repository">ARC reasoning agent <span class="external-icon" aria-hidden="true"></span></a></h3>
               <p data-stream>A knowledge-based AI framework using symbolic reasoning and rules to solve abstract visual tasks in the ARC Prize Challenge. Achieved the highest score in class, 3× the second-highest score.</p>
@@ -209,7 +230,7 @@
             <span class="project-kind" data-stream>Reasoning</span>
           </article>
           <article class="project">
-            <span class="project-index" aria-hidden="true">03</span>
+            <span class="project-index" aria-hidden="true">04</span>
             <div>
               <h3 data-stream>TerraVision</h3>
               <p data-stream>A geothermal power data visualization with hexagonal mapping, color and opacity controls, plant features, and bookmarks. Owned all front-end development, including map interactions and CSS.</p>
@@ -218,7 +239,7 @@
             <span class="project-kind" data-stream>Mapping</span>
           </article>
           <article class="project">
-            <span class="project-index" aria-hidden="true">04</span>
+            <span class="project-index" aria-hidden="true">05</span>
             <div>
               <h3 data-stream>New York Taxi Data Analysis</h3>
               <p data-stream>Analyzed NYC TLC trip records and tuned a linear regression model’s hyperparameters to improve predictive accuracy. Compared performance metrics to identify the best configurations.</p>
