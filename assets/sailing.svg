@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <pattern id="hatch" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
+      <path d="M0 0v3" stroke="#457784" stroke-width=".85"/>
+    </pattern>
+    <pattern id="ripple" width="3" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 0h3" stroke="#729ca5" stroke-width="1.4"/>
+    </pattern>
+    <path id="main" d="M159 50C142 103 99 167 61 196Q99 188 165 208Z"/>
+    <path id="jib" d="M166 65Q196 137 269 212Q219 188 183 196Q192 134 166 65Z"/>
+  </defs>
+
+  <!-- Sun, clouds and distant shore -->
+  <circle cx="214" cy="148" r="103" fill="#f5deb7"/>
+  <path d="M111 147a103 103 0 0 0 206 0" fill="url(#ripple)" opacity=".42"/>
+  <g fill="#f8faf9">
+    <path d="M235 127h96q-4-5-13-5-3-6-14-5c-6-9-19-15-31-1q-10-1-16 6-16 0-22 5Z"/>
+    <path d="M79 98h65q-4-5-11-4-6-13-18-1-6-2-12 2Z"/>
+  </g>
+  <g stroke="#93afb4" stroke-width="1">
+    <path d="M321 132h-60m-6 0h-9m79-5h17m-51 10h14M95 99h-8m-7 0h-6m40 4H97"/>
+    <path d="M33 229h293m-21-6h36m-56 10h55m-331-1h34m-22 4h48"/>
+  </g>
+  <path d="M16 228q26-6 41-14l14 1 34-15 29 14 49 6 40-4 41-12 17 2 26-12 29 10 16 2-30 9-33 13Z" fill="#d6e6e5"/>
+  <path d="M27 228q11-2 35-11l17 3 9-8 12-1 33 13 145-10 33-12 31 8-48 18Z" fill="url(#hatch)" opacity=".7"/>
+  <g stroke="#295c6a" stroke-width="1.7">
+    <path d="M60 80q10-1 16 5 4-11 15-14M87 59q8-1 11 4 4-6 11-7M41 111q7-4 14 1 0-6 8-10"/>
+  </g>
+
+  <!-- Rigging and stitched canvas -->
+  <g stroke="#264e60">
+    <path d="m159 36 7 185m-9-11 2-174m.5 13L76 228m83-185 114 178m-111-94-16 90m16-90 25 90m-39-90h24" stroke-width="1.05"/>
+    <path d="m157 37-36 11 36-1Z" fill="#c5754c" stroke="#ad6543"/>
+    <use href="#main" fill="#fffefa" stroke-width="1.5"/>
+    <use href="#jib" fill="#fffefa" stroke-width="1.45"/>
+    <path d="M159 50Q147 130 111 196L61 196C99 167 142 103 159 50Z" fill="#dfedeb" stroke="none"/>
+    <path d="M159 50C142 103 99 167 61 196L85 194Q138 125 159 50ZM166 65Q196 137 269 212Q235 196 206 195Q203 133 166 65Z" fill="url(#hatch)" stroke="none"/>
+    <path d="M159 50C142 103 99 167 61 196Q99 188 165 208M166 65Q196 137 269 212Q219 188 183 196" stroke-width="1.2"/>
+    <path d="M110 196Q146 129 159 54M85 193q37-46 61-108M144 201Q150 136 159 59M164 185q-48-14-84-10m83-17q-37-12-62-10m61-17q-23-7-42-8m41-18-24-5m30-31q37 78 39 126m22 1Q212 137 176 90m11 76q24 0 53 12m-55-40q17 1 31 6m-38-35 18 4" stroke-width=".7" stroke="#74979e"/>
+    <path d="m62 198 105 13" stroke-width="2.6"/>
+    <path d="m65 199 47 28m51-16-39 14m59-29-76 32m99-13 63-3 3 9m-189 8-5-14 25 2 5 12m-18-13 3 12m181-16 4 8" stroke-width=".85"/>
+    <path d="m103 229 13-9 21-1 6-6h36l12 6 22 1 12 6Z" fill="#fcfbf3" stroke-width="1.6"/>
+    <path d="M146 215h10v3h-12Zm19 0h12l7 3h-19Z" fill="#2d6574"/>
+    <path d="M66 224q98 10 218-5l-23 23q-70 14-178 1Z" fill="#214e60" stroke-width="1.6"/>
+    <path d="M74 229q101 8 202-6" stroke="#f2cb91" stroke-width="2"/>
+    <path d="M87 239q72 8 172-2" stroke="#6c9ca2" stroke-width="1.1"/>
+    <path d="m190 236 2 0m8-1h2m8-1h2m8-1h2" stroke="#fbf1d8" stroke-width="2"/>
+  </g>
+
+  <!-- Wake and broken reflections -->
+  <path d="M45 243q19-6 47 0t40 1 37-1 54-1 43-2 40-4l-12 29H52Z" fill="#f8faf9"/>
+  <g stroke="#417985" stroke-width="1.25">
+    <path d="M27 247q18-6 41-4 17-4 42 1 32-4 60 0t47-2 42-3 37-5h19M72 250l33-2 32 3 27-2 21 2 23-2 10 2 23-4 28 1 22-5 25 1"/>
+    <path d="M125 255h37m8 0h6m12 1 36-1m6-2h23m-144 1H83m-14-1-16 1m-8-2H34m250 1 17-2h23m-298 9h32m10 1h8m8 1h20m18-1h65m15-1h33m52 1h-32m-98 5h-47m-13 2H78m95-2h27m10-1h30m-82 6h36m-49-1h-12m-4 6h49m1 6h-23m28-3h20"/>
+    <path d="M303 259h20m-69 8h19m-230 1h18m113 21h-14m59-15h13M88 278h15m13-1h4" opacity=".5"/>
+  </g>
+</svg>

@@ -1,6 +1,6 @@
-Junseo Ha — 소프트웨어 엔지니어
+하준서 (Junseo Ha) — 소프트웨어 엔지니어
 웹사이트: https://junununseo.com/ko/
-English: https://junununseo.com/
+English: https://junununseo.com/portfolio.txt
 위치: 대한민국 서울
 이메일: beap0301@gmail.com
 GitHub: https://github.com/jha68
@@ -9,8 +9,81 @@ LinkedIn: https://www.linkedin.com/in/junseo-ha-097087250/
 
 소개
 
-AI로 만들고, 웹에서 쓸모 있게.
-LLM 애플리케이션, 검색 파이프라인, 웹 서비스를 만듭니다. 현재 대한민국 해군에서 AI 개발자이자 LLM 프로젝트 리드로 복무하고 있으며, 조지아 공과대학교에서 컴퓨터공학 학사 학위를 받았습니다.
+소프트웨어 엔지니어 · LLM 프로젝트 리드
+AI가 답하기 전에 어떤 자료를 읽을지 설계합니다.
+대한민국 해군에서 7인 개발팀을 이끌며 규정 검색과 보고서 작성을 돕는 boX LLM을 개발합니다. 조지아 공과대학교에서 컴퓨터공학 학사 학위를 받았습니다.
+
+주요 프로젝트
+
+boX LLM
+https://junununseo.com/ko/#box-llm
+해군 행정용 AI 어시스턴트 · 7인 개발팀 리드
+“그럼 예외는요?”라는 후속 질문에 답하려면 앞서 다룬 규정과 다른 문서에 있는 예외 조항을 함께 찾아야 합니다. 유사도만 기준으로 삼으면 비슷한 규정이 검색 결과를 채웠습니다.
+질문과 관련이 높고 내용이 덜 겹치는 문서 조각(청크)을 고르도록 MMR을 적용했습니다. 한 문서에서 가져오는 청크를 5개로 제한해 질문당 검색량을 50개에서 20개로 줄이고 답변 정확도를 90% 이상 유지했습니다.
+질문당 검색 청크 수 60% 감소
+  기존  50개
+  MMR 적용  20개
+일반 규정 5개와 예외 조항 1개를 비교한 회귀 테스트에서 예외 조항의 순위가 6위에서 2위로 올랐습니다.
+사용 기술: Python · FastAPI · Open WebUI · vLLM · Qdrant · PostgreSQL
+
+빅분기 실기 연습실 BigBunGi
+https://junununseo.com/ko/#bigbungi
+연습실: https://bigbungi.com/
+저장소: https://github.com/jha68/BigBunGi
+개인 프로젝트 · 2026년 10월 – 12월
+빅데이터분석기사 실기 연습 50문항과 3시간 모의시험 11회분(98문항)을 직접 출제했습니다. Pyodide로 브라우저에서 Python을 실행하고 답안을 자동 채점하는 연습실을 만들었습니다.
+AI 튜터가 코드와 실행 결과를 읽고 오류를 설명한 뒤, 대화에서 핵심 문답과 코드를 뽑아 복습 노트 초안을 만듭니다. 홈 화면에서는 풀이 기록을 조회하고 원하는 문제의 노트만 요약할 수 있습니다.
+“AI에게 질문한 문제만 보여 줘”라고 하면 앱이 D1에서 문답 ID만 가져와 목록을 만듭니다. 같은 목록을 보여 주면서 대화 본문은 전송하지 않습니다.
+질문 이력 조회 시 전송량 94.1% 감소
+  기존  277,151 B
+  ID만 조회  16,401 B
+로컬 D1에서 Worker로 보낸 UTF-8 JSON 크기입니다. 50문항에 문항당 합성 문답 6쌍을 사용했습니다.
+사용 기술: React · CodeMirror · Pyodide · Cloudflare Workers AI · D1 · OpenAI API
+
+Anchorive
+https://junununseo.com/ko/#anchorive
+AI 엔지니어링·백엔드 · 3인 팀 · 2026년 1월 – 6월
+업무 기록을 연결해 인수인계 초안을 만드는 LangGraph 엔진과 한국어 문서 검토 API를 개발했습니다. 온프레미스와 SaaS 두 버전에 모두 탑재했습니다.
+‘결제 로그 확인’과 ‘결제 장애 로그 점검’처럼 같은 업무를 다르게 쓴 기록은 하나로 묶습니다. 담당자가 다르면 현재 담당자를 우선하고, 인계자가 원문과 대조할 수 있도록 근거를 남깁니다. 사람이 고친 항목은 AI가 수정하거나 삭제할 수 없게 했습니다.
+온프레미스용으로 오픈소스 모델 20종 이상을 비교했습니다. 한국어 문서 작성·첨삭 품질과 사내 서버 용량을 고려해 Gemma 3 12B를 선택했습니다.
+3단계 인수인계 초안 검증
+  1. 필수 항목과 ID 검사
+  2. 인용문과 원문 대조
+  3. 인용문이 주장을 뒷받침하는지 검토
+사용 기술: Python · LangGraph · FastAPI · Pydantic · NestJS · Zod · Next.js
+
+다른 프로젝트
+
+ARC 추론 에이전트
+저장소: https://github.com/jha68/KBAI-to-ARC
+기호 추론과 규칙을 활용해 ARC Prize Challenge의 추상적 시각 문제를 해결하는 지식 기반 AI 프레임워크입니다. 수업에서 2위의 3배에 해당하는 최고 점수를 달성했습니다.
+사용 기술: Python · 기호 기반 AI
+
+TerraVision
+육각형 지도, 색상·투명도 조절, 발전소 정보, 북마크를 제공하는 지열 발전 데이터 시각화 프로젝트입니다. 지도 상호작용과 CSS를 포함한 프런트엔드 개발 전반을 담당했습니다.
+사용 기술: Vue · JavaScript · 데이터 시각화
+
+뉴욕 택시 데이터 분석
+뉴욕시 TLC의 택시 운행 기록을 분석하고 선형 회귀 모델의 하이퍼파라미터를 조정해 예측 정확도를 개선했습니다. 성능 지표를 비교해 최적의 설정을 도출했습니다.
+사용 기술: Python · 선형 회귀
+
+경력
+
+대한민국 해군 — AI 개발자(군 복무) · LLM 프로젝트 리드
+2025년 6월 – 현재
+해군 행정 담당자를 위한 boX LLM 개발을 이끌고 있습니다. 지휘부에 서비스 방향을 제안하고 개발 계획을 세워 팀원들에게 업무를 배분했습니다. Open WebUI를 질문과 보고서 작성 중심으로 단순화하고, 초기 백엔드를 설계해 모델 서빙을 Ollama에서 vLLM으로, 데이터베이스를 SQLite에서 PostgreSQL로 옮겼습니다.
+현재 질문에 필요한 이전 문답과 첨부 파일을 고른 뒤, 관련 정책 선별과 문서 검색 여부 판단을 병렬로 처리하도록 설계했습니다. 문서 작성을 돕는 군사 용어 사전과 태그 기반 이미지 검색도 구현했습니다.
+사용 기술: Svelte · Open WebUI · Python · FastAPI · RAG · MMR · vLLM · PostgreSQL · Qdrant
+
+Aimgonna — LLM 및 프런트엔드 엔지니어
+2025년 1월 – 2025년 6월
+질의 라우팅과 영양제 추천을 위한 LLM 자동 평가를 구축했습니다. 일반 답변 분기를 추가하고 프롬프트를 개선했으며, 웹 검색 결과를 RAG에 반영해 라우팅 정확도를 70%에서 92%로, 카테고리 일치 점수를 38%에서 52%로 높였습니다. 10가지 건강 데이터 유형을 카드 UI와 모달 편집기로 관리하는 Health Profile 대시보드를 출시했습니다.
+사용 기술: LangGraph · LangSmith · React
+
+NextIts — 인턴
+2023년 5월 – 2023년 8월
+보험 입찰에 특화된 공공 입찰 플랫폼 Gong Chal System(GCS)의 공지사항, 고객 지원, 로그인 기능을 개발했습니다. 팀과 협업해 UI와 UX를 개선했습니다.
+사용 기술: JavaScript · MySQL · HTML
 
 학력
 
@@ -26,53 +99,9 @@ LLM 애플리케이션, 검색 파이프라인, 웹 서비스를 만듭니다. �
 미국 조지아주 애틀랜타
 전체 평점: 4.07/4.3 · 전공 평점: 4.08/4.3
 
-경력
-
-대한민국 해군 — AI 개발자(군 복무) · LLM 프로젝트 리드
-2025년 6월 – 현재
-행정 업무와 지식 검색을 지원하는 해군 전군용 LLM 어시스턴트 개발을 이끌고 있습니다. 개발자 7명으로 구성된 팀을 대표해 해군 장성 및 고위 지휘부와의 회의에서 기술 설계, 개발 계획, 프로젝트 방향을 제안합니다.
-Open WebUI와 맥락을 고려하는 LLM 파이프라인을 구축했습니다. 지능형 RAG 라우터와 선택적 정책 주입으로 불필요한 컨텍스트 사용을 줄이고, 문서 이해와 작성을 돕는 군사 용어 모듈을 개발했습니다. 이미지 검색과 MMR 검색을 구현해 중복 청크를 줄이고 검색 결과의 다양성과 관련성을 높였습니다.
-사용 기술: Open WebUI · RAG · 최대 한계 관련성(MMR)
-
-Aimgonna — LLM 및 프런트엔드 엔지니어
-2025년 1월 – 2025년 6월
-질의 라우팅과 영양제 추천을 위한 LLM 자동 평가를 구축했습니다. 일반 답변 분기를 추가하고 프롬프트를 개선했으며, 웹 검색 결과를 RAG에 반영해 라우팅 정확도를 70%에서 92%로, 카테고리 일치 점수를 38%에서 52%로 높였습니다. 10가지 건강 데이터 유형을 카드 UI와 모달 편집기로 관리하는 Health Profile 대시보드를 출시했습니다.
-사용 기술: LangGraph · LangSmith · React
-
-NextIts — 인턴
-2023년 5월 – 2023년 8월
-보험 입찰에 특화된 공공 입찰 플랫폼 Gong Chal System(GCS)의 공지사항, 고객 지원, 로그인 기능을 개발했습니다. 팀과 협업해 UI와 UX를 개선했습니다.
-사용 기술: JavaScript · MySQL · HTML
-
-주요 프로젝트
-
-빅분기 (BigBunGi)
-연습실: https://bigbungi.com/
-저장소: https://github.com/jha68/BigBunGi
-빅데이터분석기사 실기를 준비하는 수험생을 위해 연습 문제 50개와 3시간 모의시험 11회분을 담은 웹 연습실을 만들었습니다. Pyodide로 브라우저의 Web Worker에서 Python을 실행해 설치 없이 바로 문제를 풀 수 있습니다.
-AI 튜터는 문제 조건과 작성한 코드, 최근 실행 결과를 바탕으로 단계별 힌트를 주고 오류 원인을 짚어 줍니다. 튜터와 나눈 대화 기록으로 핵심 문답과 코드 예시가 담긴 문제별 AI 복습 노트를 만들 수 있습니다. 종합 AI 학습 도우미는 풀이 기록과 학습자가 직접 쓴 노트를 함께 분석해 어려웠던 개념을 찾아 복습하도록 돕습니다. 다시 풀기로 표시한 문제를 모아 보거나 노트에서 강조한 부분만 요약해 달라고 요청할 수 있습니다.
-사용 기술: React · CodeMirror · Pyodide · Cloudflare Workers · D1
-
-Anchorive
-여러 단계로 구성된 검토 워크플로를 구축하고 오픈소스 LLM 20개 이상을 벤치마크했습니다. 출처 추적과 스키마 검증을 지원하는 구조화된 인수인계 문서용 LangGraph 워크플로를 설계했습니다. 패치 검증, 사용자 수정 보존, 버전 이력을 바탕으로 사람이 검토하고 지정된 범위만 수정하는 절차를 정의했습니다.
-사용 기술: Python · FastAPI · OpenRouter · Pydantic · LangGraph
-
-ARC 추론 에이전트
-저장소: https://github.com/jha68/KBAI-to-ARC
-기호 추론과 규칙을 활용해 ARC Prize Challenge의 추상적 시각 문제를 해결하는 지식 기반 AI 프레임워크입니다. 수업에서 2위의 3배에 해당하는 최고 점수를 달성했습니다.
-사용 기술: Python · 기호 기반 AI
-
-TerraVision
-육각형 지도, 색상·투명도 조절, 발전소 정보, 북마크를 제공하는 지열 발전 데이터 시각화 프로젝트입니다. 지도 상호작용과 CSS를 포함한 프런트엔드 개발 전반을 담당했습니다.
-사용 기술: Vue · JavaScript · 데이터 시각화
-
-뉴욕 택시 데이터 분석
-뉴욕시 TLC의 택시 운행 기록을 분석하고 선형 회귀 모델의 하이퍼파라미터를 조정해 예측 정확도를 개선했습니다. 성능 지표를 비교해 최적의 설정을 도출했습니다.
-사용 기술: Python · 선형 회귀
-
 기술
 
 프로그래밍: Java, Python, C, C#, JavaScript, TypeScript
-프레임워크 및 라이브러리: Vue, React, LangGraph, LangSmith, FastAPI, Pydantic, vLLM
-데이터베이스 및 도구: MySQL, PostgreSQL, Qdrant, HTML, CSS, Unity, Android Studio, Git, Docker
+프레임워크 및 라이브러리: Vue, React, Svelte, Next.js, NestJS, LangGraph, LangSmith, FastAPI, Pydantic, vLLM, Pyodide
+데이터베이스 및 도구: MySQL, PostgreSQL, Qdrant, Cloudflare D1, Workers AI, HTML, CSS, Unity, Android Studio, Git, Docker
 사용 언어: 한국어(모국어), 영어(업무 가능)

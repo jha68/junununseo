@@ -187,6 +187,34 @@
   window.addEventListener('hashchange', syncSection);
 })();
 
+// Show the current reading position without changing the URL or browser history.
+(() => {
+  const links = [...document.querySelectorAll('.sidebar nav a')];
+  const sections = links.map(link => document.getElementById(link.hash.slice(1)));
+  let current;
+
+  function markSection() {
+    const marker = Math.min(180, window.innerHeight / 3);
+    let index = sections.findLastIndex(section => section.getBoundingClientRect().top <= marker);
+    // Near the footer the last two sections may share one scroll position.
+    if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 1) {
+      const target = links.findIndex(link => link.hash === window.location.hash);
+      index = target >= 0 && sections[target].getBoundingClientRect().top >= 0
+        ? target : links.length - 1;
+    }
+    const next = links[Math.max(0, index)];
+    if (next === current) return;
+    current?.removeAttribute('aria-current');
+    next.setAttribute('aria-current', 'location');
+    current = next;
+  }
+
+  markSection();
+  window.addEventListener('scroll', markSection, { passive: true });
+  window.addEventListener('resize', markSection);
+  window.addEventListener('hashchange', markSection);
+})();
+
 // Let the fixed contact panel gently trail scrolling, then return to center.
 (() => {
   const panel = document.querySelector('.contact-links');
