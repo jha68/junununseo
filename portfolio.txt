@@ -9,81 +9,8 @@ Portrait: https://junununseo.com/assets/junseo-ha.jpg
 
 INTRODUCTION
 
-Software Engineer · LLM Project Lead
-I design what AI reads before it answers.
-I lead a seven-person team building boX LLM to help Republic of Korea Navy staff find regulations and draft reports. I have a B.S. in computer science from Georgia Tech.
-
-SELECTED PROJECTS
-
-boX LLM
-https://junununseo.com/#box-llm
-Navy AI assistant · Seven-person team lead
-“What about exceptions?” To answer that follow-up, the assistant needs both the original rule and an exception buried in another document. Ranking passages by similarity alone kept returning versions of the same rule.
-I used Maximal Marginal Relevance (MMR) to favor relevant passages that added new information. With a cap of five chunks per document, I cut retrieval from 50 to 20 chunks per question while keeping answer accuracy at or above 90%.
-60% fewer chunks per question
-  Before  50
-  With MMR  20
-In a regression test with five general rules and one exception, the exception moved from sixth place to second.
-Technologies: Python · FastAPI · Open WebUI · vLLM · Qdrant · PostgreSQL
-
-BigBunGi
-https://junununseo.com/#bigbungi
-Practice lab (Korean): https://bigbungi.com/
-Repository: https://github.com/jha68/BigBunGi
-Solo project · Oct – Dec 2026
-I wrote 50 practice problems and 11 three-hour mock exams (98 questions) for Korea’s Big Data Analysis Engineer certification. I built the lab and grader with Pyodide so learners can run Python in a browser without installing it.
-The AI tutor reads the learner’s code and latest output, explains errors, and drafts review notes with key exchanges and code snippets. Learners can ask the study assistant to find problems to revisit in their history and summarize just those notes.
-For “Show me the problems I asked about,” the app fetches only Q&A IDs from D1. It returns the same list without transferring entire conversations.
-94.1% less data per history lookup
-  Before  277,151 B
-  IDs only  16,401 B
-UTF-8 JSON sent from local D1 to the Worker in a test with 50 problems and six synthetic Q&A pairs per problem.
-Technologies: React · CodeMirror · Pyodide · Cloudflare Workers AI · D1 · OpenAI API
-
-Anchorive
-https://junununseo.com/#anchorive
-AI & backend · Team of three · Jan – Jun 2026
-I built a LangGraph handover engine and a Korean document review API for both the on-premises and SaaS editions.
-The engine merges records that describe the same task under different names. When sources disagree on who owns it, the engine favors the current owner and shows the evidence for review. The system blocks AI edits and deletions on anything a person has changed.
-I compared 20+ open-source models and chose Gemma 3 12B for its Korean writing and editing quality and fit with the on-premises hardware.
-3 stages of handover validation
-  1. Check required fields and IDs.
-  2. Match quotes to the original text.
-  3. Verify that each quote supports the claim.
-Technologies: Python · LangGraph · FastAPI · Pydantic · NestJS · Zod · Next.js
-
-OTHER PROJECTS
-
-ARC reasoning agent
-Repository: https://github.com/jha68/KBAI-to-ARC
-A knowledge-based AI framework using symbolic reasoning and rules to solve abstract visual tasks in the ARC Prize Challenge. Achieved the highest score in class, 3× the second-highest score.
-Technologies: Python · Symbolic AI
-
-TerraVision
-A geothermal power data visualization with hexagonal mapping, color and opacity controls, plant features, and bookmarks. Owned all front-end development, including map interactions and CSS.
-Technologies: Vue · JavaScript · Data visualization
-
-New York Taxi Data Analysis
-Analyzed NYC TLC trip records and tuned a linear regression model’s hyperparameters to improve predictive accuracy. Compared performance metrics to identify the best configurations.
-Technologies: Python · Linear regression
-
-EXPERIENCE
-
-Republic of Korea Navy — AI Developer (Military Service) · LLM Project Lead
-Jun 2025 – Present
-I lead development of boX LLM for Navy administrative staff. I work with Navy leadership to set priorities, plan development, and assign work. I simplified Open WebUI around questions and report drafting, designed the initial backend, and moved model serving from Ollama to vLLM and storage from SQLite to PostgreSQL.
-My retrieval pipeline selects relevant exchanges and attachments first. It then runs two tasks in parallel, choosing applicable policies and deciding whether to search documents. I also built a military terminology dictionary and tag-based image search.
-Technologies: Svelte · Open WebUI · Python · FastAPI · RAG · MMR · vLLM · PostgreSQL · Qdrant
-
-Aimgonna — LLM & Front-end Engineer
-Jan – Jun 2025
-Built automated LLM evaluations for query routing and supplement recommendations. Added a general-answer branch, refined prompts, and expanded RAG with web-search context, raising routing accuracy from 70% to 92% and category-match scores from 38% to 52%. Shipped Health Profile, a dashboard with card-based UI and modal editors for 10 health data types.
-Technologies: LangGraph · LangSmith · React
-
-NextIts — Intern
-May – Aug 2023
-Developed announcements, customer support, and login features for the Gong Chal System (GCS), a public bidding platform specializing in insurance offers. Collaborated with the team to improve its UI and UX.
-Technologies: JavaScript · MySQL · HTML
+Building with AI. Making it useful on the web.
+I build LLM applications, retrieval pipelines, and web experiences. I’m currently an AI developer and LLM project lead in the Republic of Korea Navy, with a computer science degree from Georgia Tech.
 
 EDUCATION
 
@@ -99,9 +26,53 @@ Aug 2019 – Dec 2021
 Atlanta, GA
 Overall GPA: 4.07/4.3 · Major GPA: 4.08/4.3
 
+EXPERIENCE
+
+Republic of Korea Navy — AI Developer (Military Service) · LLM Project Lead
+Jun 2025 – Present
+I lead a seven-person team building boX LLM to help Navy staff find regulations and draft reports. I proposed the service roadmap to Navy leadership, designed the initial interface and backend, and migrated model serving from Ollama to vLLM and storage from SQLite to PostgreSQL.
+The pipeline selects relevant exchanges and attachments, then chooses applicable policies and decides whether to search documents in parallel. To surface exceptions buried under similar rules, I applied Maximal Marginal Relevance (MMR) and capped retrieval at five chunks per document. This cut chunks per question by 60%, from 50 to 20, while keeping answer accuracy at or above 90%.
+Technologies: Python · FastAPI · Open WebUI · PostgreSQL · vLLM · Qdrant · RAG · MMR
+
+Aimgonna — LLM & Front-end Engineer
+Jan – Jun 2025
+Built automated LLM evaluations for query routing and supplement recommendations. Added a general-answer branch, refined prompts, and expanded RAG with web-search context, raising routing accuracy from 70% to 92% and category-match scores from 38% to 52%. Shipped Health Profile, a dashboard with card-based UI and modal editors for 10 health data types.
+Technologies: LangGraph · LangSmith · React
+
+NextIts — Intern
+May – Aug 2023
+Developed announcements, customer support, and login features for the Gong Chal System (GCS), a public bidding platform specializing in insurance offers. Collaborated with the team to improve its UI and UX.
+Technologies: JavaScript · MySQL · HTML
+
+SELECTED PROJECTS
+
+BigBunGi
+Practice lab (Korean): https://bigbungi.com/
+Repository: https://github.com/jha68/BigBunGi
+I wrote 50 practice problems and 11 three-hour mock exams (98 questions) for Korea’s Big Data Analysis Engineer practical exam. I built the browser-based lab and automatic grader with Pyodide, which runs Python in a Web Worker without a local installation.
+The AI tutor explains errors using the learner’s code and output, then drafts review notes with key exchanges and code snippets. A study assistant retrieves practice history and summarizes selected notes. Fetching only Q&A IDs from D1 returned the same list of problems with 94.1% less data sent to the Worker. I measured this in a local D1 test with 50 problems and six synthetic Q&A pairs per problem.
+Technologies: React · CodeMirror · Pyodide · Cloudflare Workers AI · D1 · OpenAI API
+
+Anchorive
+On a team of three, I built a Korean document review API and a LangGraph handover engine for on-premises and SaaS deployments. The engine merges records of the same task and shows the evidence for each choice of task owner. It checks the structure, matches quotations to source text, and verifies that the quotes support each claim. It blocks AI changes to human edits. I compared 20+ open-source models and selected Gemma 3 12B for on-premises review.
+Technologies: Python · FastAPI · LangGraph · Pydantic · NestJS · Zod · Next.js
+
+ARC reasoning agent
+Repository: https://github.com/jha68/KBAI-to-ARC
+A knowledge-based AI framework using symbolic reasoning and rules to solve abstract visual tasks in the ARC Prize Challenge. Achieved the highest score in class, 3× the second-highest score.
+Technologies: Python · Symbolic AI
+
+TerraVision
+A geothermal power data visualization with hexagonal mapping, color and opacity controls, plant features, and bookmarks. Owned all front-end development, including map interactions and CSS.
+Technologies: Vue · JavaScript · Data visualization
+
+New York Taxi Data Analysis
+Analyzed NYC TLC trip records and tuned a linear regression model’s hyperparameters to improve predictive accuracy. Compared performance metrics to identify the best configurations.
+Technologies: Python · Linear regression
+
 SKILLS
 
 Programming: Java, Python, C, C#, JavaScript, TypeScript
-Frameworks & libraries: Vue, React, Svelte, Next.js, NestJS, LangGraph, LangSmith, FastAPI, Pydantic, vLLM, Pyodide
-Databases & tools: MySQL, PostgreSQL, Qdrant, Cloudflare D1, Workers AI, HTML, CSS, Unity, Android Studio, Git, Docker
+Frameworks & libraries: Vue, React, LangGraph, LangSmith, FastAPI, Pydantic, vLLM
+Databases & tools: MySQL, PostgreSQL, Qdrant, HTML, CSS, Unity, Android Studio, Git, Docker
 Languages: Korean (native), English (professional)

@@ -1,28 +1,30 @@
-# Junseo Ha (하준서)
+# Junseo Ha
 
-> Software engineer based in Seoul, South Korea. Junseo leads a seven-person team building boX LLM for the Republic of Korea Navy. He designs retrieval pipelines, AI tutors, and tools for reviewing and handing over work. He holds a B.S. in Computer Science from Georgia Tech.
+> Software engineer based in Seoul, South Korea, building LLM applications, retrieval pipelines, and web experiences. Currently an AI developer and LLM project lead in the Republic of Korea Navy. Computer science graduate of Georgia Institute of Technology.
 
 ## Portfolio
 
-- [English portfolio](https://junununseo.com/) and [plain text](https://junununseo.com/portfolio.txt)
-- [한국어 포트폴리오](https://junununseo.com/ko/) 및 [텍스트 버전](https://junununseo.com/ko/portfolio.txt)
-- Both languages include the full text and links in the initial HTML. The optional text animation and [portrait](https://junununseo.com/assets/junseo-ha.jpg) reveal use local assets.
+- [Full plain-text portfolio](https://junununseo.com/portfolio.txt): Introduction, education, engineering experience, selected projects, skills, and contact information. No JavaScript or interaction required.
+- [Website](https://junununseo.com/): The same portfolio in semantic HTML, with ProfilePage and Person JSON-LD. Text is present in the initial response; the optional entrance animation does not generate content.
+- [한국어 포트폴리오](https://junununseo.com/ko/): 소개, 학력, 경력, 프로젝트, 기술 및 연락처를 담은 전체 한국어 버전. 상단의 English / 한국어 버튼으로 언어를 전환할 수 있으며, 모든 본문은 JavaScript 없이도 읽을 수 있습니다.
+- [한국어 텍스트 포트폴리오](https://junununseo.com/ko/portfolio.txt): 한국어 페이지와 동일한 포트폴리오를 제공하는 일반 텍스트 버전.
+- [Portrait](https://junununseo.com/assets/junseo-ha.jpg): Original photograph of Junseo Ha. The website’s playful “Generate an image” control replaces the introduction with this photo; “Hide image” restores the introduction. This interaction does not call an image-generation service.
 
-## Selected projects
+## Sections
 
-- [boX LLM](https://junununseo.com/#box-llm) helps Navy staff find regulations and draft reports. Maximal Marginal Relevance and a five-chunk limit per document reduced retrieval from 50 to 20 chunks per question (60% fewer) while maintaining at least 90% answer accuracy. In a regression test with five general rules and one exception, the exception moved from sixth to second.
-- [BigBunGi](https://junununseo.com/#bigbungi) is a solo project from October–December 2026. The [Korean practice lab](https://bigbungi.com/) includes 50 Python practice problems and 11 three-hour mock exams with 98 questions. The AI tutor explains errors and drafts review notes. The study assistant finds problems in the learner’s history and summarizes selected notes. Fetching only Q&A IDs reduced data sent from D1 to the Worker for a history lookup by 94.1%, from 277,151 B to 16,401 B of UTF-8 JSON in a local test with 50 problems and six synthetic Q&A pairs each. [Source code](https://github.com/jha68/BigBunGi)
-- [Anchorive](https://junununseo.com/#anchorive) was a three-person project from January–June 2026. Junseo built the LangGraph handover engine and Korean document review API for SaaS and on-premises use. The engine checks structure, exact quotes, and support for claims. It protects human edits. Junseo compared 20+ open-source models and selected Gemma 3 12B for on-premises review.
-- [Other projects](https://junununseo.com/#projects) include the [ARC reasoning agent](https://github.com/jha68/KBAI-to-ARC) (highest class score, 3× the runner-up), TerraVision, and New York Taxi Data Analysis.
-
-## Background
-
-- [Experience](https://junununseo.com/#experience) includes the Republic of Korea Navy (AI Developer and LLM Project Lead, June 2025–present), Aimgonna (January–June 2025, routing accuracy improved from 70% to 92% and category-match scores from 38% to 52%), and NextIts (May–August 2023).
-- [Education](https://junununseo.com/#education) includes Georgia Institute of Technology (B.S. in Computer Science, Artificial Intelligence & Media, January 2022–December 2024, overall GPA 3.77/4.0 and major GPA 3.87/4.0) and Georgia State University (Computer Science, August 2019–December 2021, overall GPA 4.07/4.3 and major GPA 4.08/4.3).
-- [Skills](https://junununseo.com/#skills) include Python, JavaScript, TypeScript, Java, C, C#, React, Vue, Svelte, Next.js, NestJS, FastAPI, LangGraph, LangSmith, Pydantic, vLLM, Pyodide, PostgreSQL, MySQL, Qdrant, Cloudflare D1, Workers AI, HTML, CSS, Unity, Android Studio, Git, and Docker. Junseo speaks Korean (native) and English (professional).
+- [Education](https://junununseo.com/#education): B.S. Computer Science, Artificial Intelligence & Media, Georgia Institute of Technology, January 2022–December 2024. Overall GPA: 3.77/4.0; major GPA: 3.87/4.0. Georgia State University, Atlanta, GA, August 2019–December 2021: majored in Computer Science. Overall GPA: 4.07/4.3; major GPA: 4.08/4.3.
+- [Experience](https://junununseo.com/#experience): Republic of Korea Navy, AI Developer (Military Service) and LLM Project Lead (June 2025–present), leading seven developers on boX LLM. MMR and a five-chunk limit per document cut retrieval from 50 to 20 chunks per question (60% fewer) while maintaining at least 90% answer accuracy. Other roles include Aimgonna (January–June 2025), improving routing accuracy from 70% to 92% and category-match scores from 38% to 52%; and NextIts (May–August 2023).
+- [Selected projects](https://junununseo.com/#projects): BigBunGi, Anchorive (Korean document review and a LangGraph handover engine with three-stage validation and protection for human edits), the ARC reasoning agent (highest class score, 3× the runner-up), TerraVision, and New York Taxi Data Analysis.
+- [BigBunGi practice lab](https://bigbungi.com/): In-browser Python practice for Korea’s Big Data Analysis Engineer certification, with 50 practice problems and 11 three-hour mock exams (98 questions). Learners can ask the AI tutor for hints and error explanations, then generate review notes from those conversations. The AI study assistant analyzes practice history and learners’ own notes to help them revisit difficult concepts. Fetching only Q&A IDs reduced data sent from D1 to the Worker for a history lookup by 94.1% in a local test with 50 problems and six synthetic Q&A pairs each.
+- [Skills](https://junununseo.com/#skills): Java, Python, C, C#, JavaScript, TypeScript; Vue, React, LangGraph, LangSmith, FastAPI, Pydantic, vLLM; MySQL, PostgreSQL, Qdrant, HTML, CSS, Unity, Android Studio, Git, Docker. Korean (native) and English (professional).
 
 ## Contact and profiles
 
 - [Email](mailto:beap0301@gmail.com)
 - [GitHub](https://github.com/jha68)
 - [LinkedIn](https://www.linkedin.com/in/junseo-ha-097087250/)
+
+## Project repositories
+
+- [BigBunGi](https://github.com/jha68/BigBunGi)
+- [ARC reasoning agent](https://github.com/jha68/KBAI-to-ARC)

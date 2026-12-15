@@ -1,4 +1,4 @@
-"""Refresh content-based URLs for the portfolio’s static assets."""
+"""Refresh static asset URLs so new deployments load the matching CSS and JS."""
 
 from hashlib import sha256
 from pathlib import Path
@@ -18,7 +18,7 @@ def version(match):
 for page in pages:
     source = page.read_text(encoding="utf-8")
     updated = re.sub(
-        r'"/(styles\.css|stream\.js|favicon\.svg|assets/sailing\.svg)(?:\?v=[a-f0-9]+)?"',
+        r'"/(styles\.css|stream\.js|favicon\.svg)(?:\?v=[a-f0-9]+)?"',
         version,
         source,
     )

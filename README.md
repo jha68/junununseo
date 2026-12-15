@@ -34,7 +34,7 @@ All substantive portfolio content and links are in the initial HTML response. Re
 
 The canonical origin is `https://junununseo.com/`, matching `CNAME`. Update those URLs together if the domain changes. Crawlers still decide whether and when to index the site; serving these files does not guarantee indexing.
 
-The featured projects have matching anchors in both languages (`#box-llm`, `#bigbungi`, and `#anchorive`). Their descriptions draw on Junseo’s project portfolios, including the January–June 2026 Anchorive team project. Keep the scope of each measurement with the result. The boX LLM chart compares retrieved chunks per question, and the BigBunGi chart compares the size of a local D1 history lookup with synthetic data. Update the chart ratios in `styles.css` alongside the labels if those measurements change.
+Portfolio content is based on the updated English résumé, including ROK Navy experience and Anchorive (March–June 2026). The original résumé is not included.
 
 ## Hosting
 
@@ -42,4 +42,4 @@ The live site is [junununseo.com](https://junununseo.com/). GitHub Pages already
 
 Completed portfolio updates should be checked, committed, and published to `main` by default, unless local-only work is explicitly requested. Include the latest remote changes before publishing and use a normal fast-forward push. Wait for the matching **pages build and deployment** run to succeed, then verify the live site. Editing local files alone does not update the public URL. GitHub Pages deployment and caching introduce a short delay after a push.
 
-Before committing, run `python3 scripts/version-assets.py` to refresh content-based asset URL versions in both language pages. Updated CSS, JavaScript, sailboat illustration, and favicon then get fresh URLs instead of reusing an earlier cached version. `.nojekyll` keeps publication static, with no Jekyll processing.
+Before committing, run `python3 scripts/version-assets.py` to refresh content-based asset URL versions in both language pages. Updated CSS, JavaScript, and the favicon then get fresh URLs instead of reusing an earlier cached version. `.nojekyll` keeps publication static, with no Jekyll processing.
