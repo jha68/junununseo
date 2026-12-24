@@ -1,6 +1,6 @@
 # Junseo Ha
 
-> Software engineer based in Seoul, South Korea, building LLM applications, retrieval pipelines, and web experiences. Currently an AI developer and LLM project lead in the Republic of Korea Navy. Computer science graduate of Georgia Institute of Technology.
+> Junseo Ha is a software engineer based in Seoul, South Korea, leading a team of seven in the Republic of Korea Navy. Junseo has planned and built LLM services for the Navy and Aimgonna, a U.S. healthcare startup, improving accuracy and reducing response times. At Aimgonna, Junseo raised query routing accuracy from 70% to 92%.
 
 ## Portfolio
 

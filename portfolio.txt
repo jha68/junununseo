@@ -9,8 +9,8 @@ Portrait: https://junununseo.com/assets/junseo-ha.jpg
 
 INTRODUCTION
 
-Building with AI. Making it useful on the web.
-I build LLM applications, retrieval pipelines, and web experiences. I’m currently an AI developer and LLM project lead in the Republic of Korea Navy, with a computer science degree from Georgia Tech.
+Higher accuracy. Faster responses.
+I’ve planned and built LLM services for the Republic of Korea Navy and Aimgonna, a U.S. healthcare startup. I now lead a team of seven in the Navy. At Aimgonna, I raised query routing accuracy from 70% to 92%.
 
 EDUCATION
 
