@@ -1,6 +1,6 @@
 # Junseo Ha
 
-> Junseo Ha is a software engineer based in Seoul, South Korea, leading a team of seven in the Republic of Korea Navy. Junseo has planned and built LLM services for the Navy and Aimgonna, a U.S. healthcare startup, improving accuracy and reducing response times. At Aimgonna, Junseo raised query routing accuracy from 70% to 92%.
+> Junseo Ha is a software engineer based in Seoul, South Korea. Junseo has planned and built LLM services for the Republic of Korea Navy and Aimgonna, a U.S. healthcare startup, improving accuracy and reducing response times. Junseo draws on a background in front-end development to design and build user experiences that make AI quick and easy for anyone to use.
 
 ## Portfolio
 

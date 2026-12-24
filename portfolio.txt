@@ -10,7 +10,7 @@ Portrait: https://junununseo.com/assets/junseo-ha.jpg
 INTRODUCTION
 
 Higher accuracy. Faster responses.
-I’ve planned and built LLM services for the Republic of Korea Navy and Aimgonna, a U.S. healthcare startup. I now lead a team of seven in the Navy. At Aimgonna, I raised query routing accuracy from 70% to 92%.
+I’ve planned and built LLM services for the Republic of Korea Navy and Aimgonna, a U.S. healthcare startup. I draw on my front-end development background to design and build user experiences that make AI quick and easy for anyone to use.
 
 EDUCATION
 
