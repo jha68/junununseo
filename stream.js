@@ -6,17 +6,12 @@
   if (!studio) return;
   const introduction = document.getElementById('hero-introduction');
   const control = studio.querySelector('summary');
-  const status = studio.querySelector('.portrait-status');
-  const messages = document.documentElement.lang === 'ko'
-    ? { ready: '궁금하실까 봐 제 얼굴도 보여드려요', generating: '이미지 생성 중…' }
-    : { ready: "Here's my face in case you wondered", generating: 'Generating an image…' };
   const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
   let timer;
 
   function reveal() {
     window.clearTimeout(timer);
     studio.classList.remove('is-generating');
-    status.textContent = messages.ready;
   }
 
   studio.addEventListener('toggle', () => {
@@ -25,7 +20,6 @@
     // Inert also removes its links from keyboard navigation during the fade.
     introduction.inert = studio.open;
     if (!studio.open || motion.matches) return;
-    status.textContent = messages.generating;
     studio.classList.add('is-generating');
     timer = window.setTimeout(reveal, 1200);
   });
