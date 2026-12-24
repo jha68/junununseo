@@ -30,7 +30,7 @@ EXPERIENCE
 
 Republic of Korea Navy — AI Developer (Military Service) · LLM Project Lead
 Jun 2025 – Present
-I lead a seven-person team building boX LLM to help Navy staff find regulations and draft reports. I proposed the service roadmap to Navy leadership, designed the initial interface and backend, and migrated model serving from Ollama to vLLM and storage from SQLite to PostgreSQL.
+I lead a seven-person team building OceanAI to help Navy staff find regulations and draft reports. I proposed the service roadmap to Navy leadership, designed the initial interface and backend, and migrated model serving from Ollama to vLLM and storage from SQLite to PostgreSQL.
 The pipeline selects relevant exchanges and attachments, then chooses applicable policies and decides whether to search documents in parallel. To surface exceptions buried under similar rules, I applied Maximal Marginal Relevance (MMR) and capped retrieval at five chunks per document. This cut chunks per question by 60%, from 50 to 20, while keeping answer accuracy at or above 90%.
 Technologies: Python · FastAPI · Open WebUI · PostgreSQL · vLLM · Qdrant · RAG · MMR
 
